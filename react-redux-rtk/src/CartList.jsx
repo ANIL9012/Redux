@@ -33,13 +33,11 @@ function CartList() {
 
   return (
     <div className="cart-container">
-      {/* HEADER */}
       <div className="card-header">
         <h2>Your Cart Items</h2>
         <span>{cartItems.length} Items</span>
       </div>
 
-      {/* CART ITEMS */}
       {cartItems.length > 0 ? (
         cartItems.map((item) => (
           <div key={item.id} className="cart-item">
@@ -47,14 +45,12 @@ function CartList() {
               {/* IMAGE */}
               <img src={item.thumbnail} alt={item.title} />
 
-              {/* DETAILS */}
               <div className="item-details">
                 <h4>{item.title}</h4>
                 <p>{item.brand}</p>
               </div>
             </div>
 
-            {/* ACTION */}
             <div className="item-action">
               <div style={{ display: "flex" }}>
                 <input
@@ -86,7 +82,6 @@ function CartList() {
         <h3>No Cart Items</h3>
       )}
 
-      {/* FOOTER */}
       <div className="cart-footer">
         Total: $
         {cartItems
