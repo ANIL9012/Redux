@@ -33,15 +33,17 @@ function Product() {
             products.map((item) => {
               return (
                 <div className="card" key={item.id}>
+                  {/* IMAGE CONTAINER - Better structure */}
                   <div className="image-container">
                     <img
                       src={item.thumbnail}
                       alt={item.title}
                       onError={handleImageError}
-                      loading="lazy"
+                      loading="lazy" // Lazy loading for better performance
                     />
                   </div>
 
+                  {/* CONTENT */}
                   <div className="content">
                     <h3 className="title">{item.title}</h3>
                     <span className="brand">{item.brand}</span>
