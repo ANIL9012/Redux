@@ -1,4 +1,3 @@
-/* Global Styles */
 * {
   margin: 0;
   padding: 0;
@@ -18,8 +17,6 @@ body {
   min-height: 100vh;
 }
 
-/* Header Styles */
-/* Header Styles */
 .header {
   background: rgba(37, 59, 50, 0.95);
   backdrop-filter: blur(10px);
@@ -35,7 +32,6 @@ body {
   z-index: 1000;
 }
 
-/* Logo Styles */
 .logo {
   font-size: 1.8rem;
   font-weight: bold;
@@ -54,7 +50,6 @@ body {
   color: transparent;
 }
 
-/* Hamburger Menu Button - Hidden on Desktop */
 .hamburger {
   display: none;
   flex-direction: column;
@@ -83,7 +78,6 @@ body {
   transform: rotate(-45deg) translate(5px, -6px);
 }
 
-/* Navigation Styles - Desktop */
 .navbar {
   display: flex;
   gap: 1.5rem;
@@ -119,7 +113,6 @@ body {
   transform: translateY(-2px);
 }
 
-/* Header Right Section */
 .header-right {
   display: flex;
   align-items: center;
@@ -127,7 +120,6 @@ body {
   flex-wrap: wrap;
 }
 
-/* Search Box Styles */
 .search-box {
   position: relative;
   display: flex;
@@ -162,7 +154,6 @@ body {
   transform: scale(1.1);
 }
 
-/* Overlay for mobile menu */
 .overlay {
   position: fixed;
   top: 0;
@@ -183,19 +174,16 @@ body {
   }
 }
 
-/* Mobile Responsive Styles */
 @media (max-width: 768px) {
   .header {
     padding: 1rem;
     position: relative;
   }
 
-  /* Show Hamburger on Mobile */
   .hamburger {
     display: flex;
   }
 
-  /* Hide navbar by default on mobile */
   .navbar {
     position: fixed;
     top: 0;
@@ -212,7 +200,6 @@ body {
     box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
   }
 
-  /* Show navbar when open */
   .navbar.open {
     left: 0;
   }
@@ -283,7 +270,6 @@ body {
   }
 }
 
-/* Tablet Styles */
 @media (min-width: 769px) and (max-width: 1024px) {
   .navbar {
     gap: 1rem;
@@ -298,7 +284,6 @@ body {
   }
 }
 
-/* Animation for menu items */
 @keyframes slideIn {
   from {
     opacity: 0;
@@ -337,7 +322,6 @@ body {
   margin: 0 auto;
 }
 
-/* Grid Layout */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -356,7 +340,6 @@ body {
   }
 }
 
-/* Card Styles */
 .card {
   background: white;
   border-radius: 20px;
@@ -393,7 +376,6 @@ body {
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
 }
 
-/* Image Container Styles */
 .card .image-container {
   width: 100%;
   background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
@@ -406,7 +388,6 @@ body {
   position: relative;
 }
 
-/* Image Styles - Full image visible */
 .card img {
   width: 100%;
   height: auto;
@@ -416,17 +397,14 @@ body {
   display: block;
 }
 
-/* Hover effect */
 .card:hover img {
   transform: scale(1.08);
 }
 
-/* Optional: Add a subtle zoom effect on image container */
 .card:hover .image-container {
   background: linear-gradient(135deg, #e8ecf1 0%, #dce1e8 100%);
 }
 
-/* Responsive adjustments */
 @media (max-width: 768px) {
   .card .image-container {
     min-height: 180px;
@@ -449,7 +427,6 @@ body {
   }
 }
 
-/* Card Content */
 .content {
   padding: 1.5rem;
   background: white;
@@ -495,7 +472,6 @@ body {
   gap: 0.3rem;
 }
 
-/* Button Base Styles */
 .btn {
   width: 100%;
   padding: 0.8rem;
@@ -520,7 +496,6 @@ body {
   transform: translateY(0);
 }
 
-/* Disabled Button - Specific and Separate */
 .remove-btn {
   background: #6a2626 !important;
   background-color: #6a2626 !important;
@@ -529,7 +504,6 @@ body {
   /* pointer-events: none; This disables clicking */
 }
 
-/* Alternative without !important - More specific selector */
 button.remove-btn,
 .btn.remove-btn {
   background: #6a2626;
@@ -546,7 +520,6 @@ button.remove-btn:hover,
   /* transform: none; */
   /* box-shadow: none; */
 }
-/* AddToCart Component Styles (if needed) */
 .cart-icon {
   position: relative;
   cursor: pointer;
@@ -570,7 +543,6 @@ button.remove-btn:hover,
   font-weight: bold;
 }
 
-/* Mobile Responsive Styles */
 @media (max-width: 768px) {
   .header {
     padding: 1rem;
@@ -677,7 +649,6 @@ button.remove-btn:hover,
   }
 }
 
-/* Tablet Responsive */
 @media (min-width: 769px) and (max-width: 1024px) {
   .product-section {
     padding: 2rem 1.5rem;
@@ -693,7 +664,6 @@ button.remove-btn:hover,
   }
 }
 
-/* Loading Animation (optional) */
 @keyframes shimmer {
   0% {
     background-position: -1000px 0;
@@ -709,7 +679,6 @@ button.remove-btn:hover,
   animation: shimmer 2s infinite;
 }
 
-/* Scrollbar Styling */
 ::-webkit-scrollbar {
   width: 10px;
 }
