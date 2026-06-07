@@ -499,26 +499,18 @@ body {
 .remove-btn {
   background: #6a2626 !important;
   background-color: #6a2626 !important;
-  /* cursor: not-allowed !important; */
-  /* opacity: 0.8; */
-  /* pointer-events: none; This disables clicking */
 }
 
 button.remove-btn,
 .btn.remove-btn {
   background: #6a2626;
   background-color: #6a2626;
-  /* cursor: not-allowed; */
-  /* transform: none; */
-  /* box-shadow: none; */
 }
 
 button.remove-btn:hover,
 .btn.remove-btn:hover {
   background: #6a2626;
   background-color: #6a2626;
-  /* transform: none; */
-  /* box-shadow: none; */
 }
 .cart-icon {
   position: relative;
