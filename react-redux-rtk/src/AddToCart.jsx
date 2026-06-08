@@ -8,7 +8,6 @@ function AddToCart() {
   return (
     <>
       <div className="header-right">
-        {/* CART */}
         <Link to="/cart">
           <div className="cart">
             <span className="cartbucket">🛒</span>
